@@ -1,0 +1,11 @@
+C:\Users\Student2.IZHKOOP\source\repos\Taxi\Taxi v2\bin\Debug\Taxi v2.accdb
+C:\Users\Student2.IZHKOOP\source\repos\Taxi\Taxi v2\bin\Debug\Taxi v2.exe.config
+C:\Users\Student2.IZHKOOP\source\repos\Taxi\Taxi v2\bin\Debug\Taxi v2.exe
+C:\Users\Student2.IZHKOOP\source\repos\Taxi\Taxi v2\bin\Debug\Taxi v2.pdb
+C:\Users\Student2.IZHKOOP\source\repos\Taxi\Taxi v2\obj\Debug\Taxi v2.csproj.AssemblyReference.cache
+C:\Users\Student2.IZHKOOP\source\repos\Taxi\Taxi v2\obj\Debug\Taxi_v2.Form1.resources
+C:\Users\Student2.IZHKOOP\source\repos\Taxi\Taxi v2\obj\Debug\Taxi_v2.Properties.Resources.resources
+C:\Users\Student2.IZHKOOP\source\repos\Taxi\Taxi v2\obj\Debug\Taxi v2.csproj.GenerateResource.cache
+C:\Users\Student2.IZHKOOP\source\repos\Taxi\Taxi v2\obj\Debug\Taxi v2.csproj.CoreCompileInputs.cache
+C:\Users\Student2.IZHKOOP\source\repos\Taxi\Taxi v2\obj\Debug\Taxi v2.exe
+C:\Users\Student2.IZHKOOP\source\repos\Taxi\Taxi v2\obj\Debug\Taxi v2.pdb
