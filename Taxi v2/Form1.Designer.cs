@@ -30,13 +30,6 @@
         {
             this.components = new System.ComponentModel.Container();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            this.idTripDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.idTariffDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.idDriverDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.idServiceDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.distanceDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.totalPriceDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.tripDateDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.tripsBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.taxi_v2DataSet = new Taxi_v2.Taxi_v2DataSet();
             this.tabControl1 = new System.Windows.Forms.TabControl();
@@ -63,30 +56,16 @@
             this.taxiv2DataSetBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.tabPage2 = new System.Windows.Forms.TabPage();
             this.dataGridView2 = new System.Windows.Forms.DataGridView();
-            this.idTariffDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.tariffNameDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.basePriceDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.pricePerKmDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.tariffsBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.button4 = new System.Windows.Forms.Button();
             this.tabPage3 = new System.Windows.Forms.TabPage();
             this.dataGridView3 = new System.Windows.Forms.DataGridView();
-            this.idcarDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.carModelDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.licensePlateDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.comfortClassDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.carsBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.tabPage4 = new System.Windows.Forms.TabPage();
             this.dataGridView4 = new System.Windows.Forms.DataGridView();
-            this.idServiceDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.serviceNameDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.servicePriceDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.extraServicesBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.tabPage5 = new System.Windows.Forms.TabPage();
             this.dataGridView5 = new System.Windows.Forms.DataGridView();
-            this.idDriverDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.fullNameDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.idCarDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.driversBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.button3 = new System.Windows.Forms.Button();
             this.carsTableAdapter = new Taxi_v2.Taxi_v2DataSetTableAdapters.CarsTableAdapter();
@@ -95,6 +74,27 @@
             this.driversTableAdapter = new Taxi_v2.Taxi_v2DataSetTableAdapters.DriversTableAdapter();
             this.tariffsTableAdapter = new Taxi_v2.Taxi_v2DataSetTableAdapters.TariffsTableAdapter();
             this.tripsTableAdapter = new Taxi_v2.Taxi_v2DataSetTableAdapters.TripsTableAdapter();
+            this.idTripDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.idTariffDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.idDriverDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.idServiceDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.distanceDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.totalPriceDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.tripDateDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.idTariffDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.tariffNameDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.basePriceDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.pricePerKmDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.idcarDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.carModelDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.licensePlateDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.comfortClassDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.idServiceDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.serviceNameDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.servicePriceDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.idDriverDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.fullNameDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.idCarDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.tripsBindingSource)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.taxi_v2DataSet)).BeginInit();
@@ -136,48 +136,6 @@
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.Size = new System.Drawing.Size(748, 182);
             this.dataGridView1.TabIndex = 0;
-            // 
-            // idTripDataGridViewTextBoxColumn
-            // 
-            this.idTripDataGridViewTextBoxColumn.DataPropertyName = "id_Trip";
-            this.idTripDataGridViewTextBoxColumn.HeaderText = "id_Trip";
-            this.idTripDataGridViewTextBoxColumn.Name = "idTripDataGridViewTextBoxColumn";
-            // 
-            // idTariffDataGridViewTextBoxColumn1
-            // 
-            this.idTariffDataGridViewTextBoxColumn1.DataPropertyName = "id_Tariff";
-            this.idTariffDataGridViewTextBoxColumn1.HeaderText = "id_Tariff";
-            this.idTariffDataGridViewTextBoxColumn1.Name = "idTariffDataGridViewTextBoxColumn1";
-            // 
-            // idDriverDataGridViewTextBoxColumn1
-            // 
-            this.idDriverDataGridViewTextBoxColumn1.DataPropertyName = "id_Driver";
-            this.idDriverDataGridViewTextBoxColumn1.HeaderText = "id_Driver";
-            this.idDriverDataGridViewTextBoxColumn1.Name = "idDriverDataGridViewTextBoxColumn1";
-            // 
-            // idServiceDataGridViewTextBoxColumn1
-            // 
-            this.idServiceDataGridViewTextBoxColumn1.DataPropertyName = "id_Service";
-            this.idServiceDataGridViewTextBoxColumn1.HeaderText = "id_Service";
-            this.idServiceDataGridViewTextBoxColumn1.Name = "idServiceDataGridViewTextBoxColumn1";
-            // 
-            // distanceDataGridViewTextBoxColumn
-            // 
-            this.distanceDataGridViewTextBoxColumn.DataPropertyName = "Distance";
-            this.distanceDataGridViewTextBoxColumn.HeaderText = "Distance";
-            this.distanceDataGridViewTextBoxColumn.Name = "distanceDataGridViewTextBoxColumn";
-            // 
-            // totalPriceDataGridViewTextBoxColumn
-            // 
-            this.totalPriceDataGridViewTextBoxColumn.DataPropertyName = "Total_Price";
-            this.totalPriceDataGridViewTextBoxColumn.HeaderText = "Total_Price";
-            this.totalPriceDataGridViewTextBoxColumn.Name = "totalPriceDataGridViewTextBoxColumn";
-            // 
-            // tripDateDataGridViewTextBoxColumn
-            // 
-            this.tripDateDataGridViewTextBoxColumn.DataPropertyName = "Trip_Date";
-            this.tripDateDataGridViewTextBoxColumn.HeaderText = "Trip_Date";
-            this.tripDateDataGridViewTextBoxColumn.Name = "tripDateDataGridViewTextBoxColumn";
             // 
             // tripsBindingSource
             // 
@@ -438,30 +396,6 @@
             this.dataGridView2.Size = new System.Drawing.Size(443, 150);
             this.dataGridView2.TabIndex = 1;
             // 
-            // idTariffDataGridViewTextBoxColumn
-            // 
-            this.idTariffDataGridViewTextBoxColumn.DataPropertyName = "id_Tariff";
-            this.idTariffDataGridViewTextBoxColumn.HeaderText = "id_Tariff";
-            this.idTariffDataGridViewTextBoxColumn.Name = "idTariffDataGridViewTextBoxColumn";
-            // 
-            // tariffNameDataGridViewTextBoxColumn
-            // 
-            this.tariffNameDataGridViewTextBoxColumn.DataPropertyName = "Tariff_Name";
-            this.tariffNameDataGridViewTextBoxColumn.HeaderText = "Tariff_Name";
-            this.tariffNameDataGridViewTextBoxColumn.Name = "tariffNameDataGridViewTextBoxColumn";
-            // 
-            // basePriceDataGridViewTextBoxColumn
-            // 
-            this.basePriceDataGridViewTextBoxColumn.DataPropertyName = "BasePrice";
-            this.basePriceDataGridViewTextBoxColumn.HeaderText = "BasePrice";
-            this.basePriceDataGridViewTextBoxColumn.Name = "basePriceDataGridViewTextBoxColumn";
-            // 
-            // pricePerKmDataGridViewTextBoxColumn
-            // 
-            this.pricePerKmDataGridViewTextBoxColumn.DataPropertyName = "PricePerKm";
-            this.pricePerKmDataGridViewTextBoxColumn.HeaderText = "PricePerKm";
-            this.pricePerKmDataGridViewTextBoxColumn.Name = "pricePerKmDataGridViewTextBoxColumn";
-            // 
             // tariffsBindingSource
             // 
             this.tariffsBindingSource.DataMember = "Tariffs";
@@ -504,30 +438,6 @@
             this.dataGridView3.Size = new System.Drawing.Size(443, 243);
             this.dataGridView3.TabIndex = 0;
             // 
-            // idcarDataGridViewTextBoxColumn
-            // 
-            this.idcarDataGridViewTextBoxColumn.DataPropertyName = "id_car";
-            this.idcarDataGridViewTextBoxColumn.HeaderText = "id_car";
-            this.idcarDataGridViewTextBoxColumn.Name = "idcarDataGridViewTextBoxColumn";
-            // 
-            // carModelDataGridViewTextBoxColumn
-            // 
-            this.carModelDataGridViewTextBoxColumn.DataPropertyName = "Car_Model";
-            this.carModelDataGridViewTextBoxColumn.HeaderText = "Car_Model";
-            this.carModelDataGridViewTextBoxColumn.Name = "carModelDataGridViewTextBoxColumn";
-            // 
-            // licensePlateDataGridViewTextBoxColumn
-            // 
-            this.licensePlateDataGridViewTextBoxColumn.DataPropertyName = "License_Plate";
-            this.licensePlateDataGridViewTextBoxColumn.HeaderText = "License_Plate";
-            this.licensePlateDataGridViewTextBoxColumn.Name = "licensePlateDataGridViewTextBoxColumn";
-            // 
-            // comfortClassDataGridViewTextBoxColumn
-            // 
-            this.comfortClassDataGridViewTextBoxColumn.DataPropertyName = "Comfort_Class";
-            this.comfortClassDataGridViewTextBoxColumn.HeaderText = "Comfort_Class";
-            this.comfortClassDataGridViewTextBoxColumn.Name = "comfortClassDataGridViewTextBoxColumn";
-            // 
             // carsBindingSource
             // 
             this.carsBindingSource.DataMember = "Cars";
@@ -558,24 +468,6 @@
             this.dataGridView4.Size = new System.Drawing.Size(343, 210);
             this.dataGridView4.TabIndex = 0;
             // 
-            // idServiceDataGridViewTextBoxColumn
-            // 
-            this.idServiceDataGridViewTextBoxColumn.DataPropertyName = "id_Service";
-            this.idServiceDataGridViewTextBoxColumn.HeaderText = "id_Service";
-            this.idServiceDataGridViewTextBoxColumn.Name = "idServiceDataGridViewTextBoxColumn";
-            // 
-            // serviceNameDataGridViewTextBoxColumn
-            // 
-            this.serviceNameDataGridViewTextBoxColumn.DataPropertyName = "Service_Name";
-            this.serviceNameDataGridViewTextBoxColumn.HeaderText = "Service_Name";
-            this.serviceNameDataGridViewTextBoxColumn.Name = "serviceNameDataGridViewTextBoxColumn";
-            // 
-            // servicePriceDataGridViewTextBoxColumn
-            // 
-            this.servicePriceDataGridViewTextBoxColumn.DataPropertyName = "Service_Price";
-            this.servicePriceDataGridViewTextBoxColumn.HeaderText = "Service_Price";
-            this.servicePriceDataGridViewTextBoxColumn.Name = "servicePriceDataGridViewTextBoxColumn";
-            // 
             // extraServicesBindingSource
             // 
             this.extraServicesBindingSource.DataMember = "ExtraServices";
@@ -605,24 +497,6 @@
             this.dataGridView5.Name = "dataGridView5";
             this.dataGridView5.Size = new System.Drawing.Size(343, 218);
             this.dataGridView5.TabIndex = 0;
-            // 
-            // idDriverDataGridViewTextBoxColumn
-            // 
-            this.idDriverDataGridViewTextBoxColumn.DataPropertyName = "id_Driver";
-            this.idDriverDataGridViewTextBoxColumn.HeaderText = "id_Driver";
-            this.idDriverDataGridViewTextBoxColumn.Name = "idDriverDataGridViewTextBoxColumn";
-            // 
-            // fullNameDataGridViewTextBoxColumn
-            // 
-            this.fullNameDataGridViewTextBoxColumn.DataPropertyName = "Full_Name";
-            this.fullNameDataGridViewTextBoxColumn.HeaderText = "Full_Name";
-            this.fullNameDataGridViewTextBoxColumn.Name = "fullNameDataGridViewTextBoxColumn";
-            // 
-            // idCarDataGridViewTextBoxColumn1
-            // 
-            this.idCarDataGridViewTextBoxColumn1.DataPropertyName = "id_Car";
-            this.idCarDataGridViewTextBoxColumn1.HeaderText = "id_Car";
-            this.idCarDataGridViewTextBoxColumn1.Name = "idCarDataGridViewTextBoxColumn1";
             // 
             // driversBindingSource
             // 
@@ -664,6 +538,132 @@
             // tripsTableAdapter
             // 
             this.tripsTableAdapter.ClearBeforeFill = true;
+            // 
+            // idTripDataGridViewTextBoxColumn
+            // 
+            this.idTripDataGridViewTextBoxColumn.DataPropertyName = "id_Trip";
+            this.idTripDataGridViewTextBoxColumn.HeaderText = "Номер поездки";
+            this.idTripDataGridViewTextBoxColumn.Name = "idTripDataGridViewTextBoxColumn";
+            // 
+            // idTariffDataGridViewTextBoxColumn1
+            // 
+            this.idTariffDataGridViewTextBoxColumn1.DataPropertyName = "id_Tariff";
+            this.idTariffDataGridViewTextBoxColumn1.HeaderText = "Номер тарифа";
+            this.idTariffDataGridViewTextBoxColumn1.Name = "idTariffDataGridViewTextBoxColumn1";
+            // 
+            // idDriverDataGridViewTextBoxColumn1
+            // 
+            this.idDriverDataGridViewTextBoxColumn1.DataPropertyName = "id_Driver";
+            this.idDriverDataGridViewTextBoxColumn1.HeaderText = "Номер водителя";
+            this.idDriverDataGridViewTextBoxColumn1.Name = "idDriverDataGridViewTextBoxColumn1";
+            // 
+            // idServiceDataGridViewTextBoxColumn1
+            // 
+            this.idServiceDataGridViewTextBoxColumn1.DataPropertyName = "id_Service";
+            this.idServiceDataGridViewTextBoxColumn1.HeaderText = "Номер услуги";
+            this.idServiceDataGridViewTextBoxColumn1.Name = "idServiceDataGridViewTextBoxColumn1";
+            // 
+            // distanceDataGridViewTextBoxColumn
+            // 
+            this.distanceDataGridViewTextBoxColumn.DataPropertyName = "Distance";
+            this.distanceDataGridViewTextBoxColumn.HeaderText = "Расстояние (км)";
+            this.distanceDataGridViewTextBoxColumn.Name = "distanceDataGridViewTextBoxColumn";
+            // 
+            // totalPriceDataGridViewTextBoxColumn
+            // 
+            this.totalPriceDataGridViewTextBoxColumn.DataPropertyName = "Total_Price";
+            this.totalPriceDataGridViewTextBoxColumn.HeaderText = "Цена (Руб.)";
+            this.totalPriceDataGridViewTextBoxColumn.Name = "totalPriceDataGridViewTextBoxColumn";
+            // 
+            // tripDateDataGridViewTextBoxColumn
+            // 
+            this.tripDateDataGridViewTextBoxColumn.DataPropertyName = "Trip_Date";
+            this.tripDateDataGridViewTextBoxColumn.HeaderText = "Дата поездки";
+            this.tripDateDataGridViewTextBoxColumn.Name = "tripDateDataGridViewTextBoxColumn";
+            // 
+            // idTariffDataGridViewTextBoxColumn
+            // 
+            this.idTariffDataGridViewTextBoxColumn.DataPropertyName = "id_Tariff";
+            this.idTariffDataGridViewTextBoxColumn.HeaderText = "Номер тарифа";
+            this.idTariffDataGridViewTextBoxColumn.Name = "idTariffDataGridViewTextBoxColumn";
+            // 
+            // tariffNameDataGridViewTextBoxColumn
+            // 
+            this.tariffNameDataGridViewTextBoxColumn.DataPropertyName = "Tariff_Name";
+            this.tariffNameDataGridViewTextBoxColumn.HeaderText = "Название тарифа";
+            this.tariffNameDataGridViewTextBoxColumn.Name = "tariffNameDataGridViewTextBoxColumn";
+            // 
+            // basePriceDataGridViewTextBoxColumn
+            // 
+            this.basePriceDataGridViewTextBoxColumn.DataPropertyName = "BasePrice";
+            this.basePriceDataGridViewTextBoxColumn.HeaderText = "Базовая цена";
+            this.basePriceDataGridViewTextBoxColumn.Name = "basePriceDataGridViewTextBoxColumn";
+            // 
+            // pricePerKmDataGridViewTextBoxColumn
+            // 
+            this.pricePerKmDataGridViewTextBoxColumn.DataPropertyName = "PricePerKm";
+            this.pricePerKmDataGridViewTextBoxColumn.HeaderText = "Цена за км";
+            this.pricePerKmDataGridViewTextBoxColumn.Name = "pricePerKmDataGridViewTextBoxColumn";
+            // 
+            // idcarDataGridViewTextBoxColumn
+            // 
+            this.idcarDataGridViewTextBoxColumn.DataPropertyName = "id_car";
+            this.idcarDataGridViewTextBoxColumn.HeaderText = "Номер машины";
+            this.idcarDataGridViewTextBoxColumn.Name = "idcarDataGridViewTextBoxColumn";
+            // 
+            // carModelDataGridViewTextBoxColumn
+            // 
+            this.carModelDataGridViewTextBoxColumn.DataPropertyName = "Car_Model";
+            this.carModelDataGridViewTextBoxColumn.HeaderText = "Модель машины";
+            this.carModelDataGridViewTextBoxColumn.Name = "carModelDataGridViewTextBoxColumn";
+            // 
+            // licensePlateDataGridViewTextBoxColumn
+            // 
+            this.licensePlateDataGridViewTextBoxColumn.DataPropertyName = "License_Plate";
+            this.licensePlateDataGridViewTextBoxColumn.HeaderText = "Регистрационный номер";
+            this.licensePlateDataGridViewTextBoxColumn.Name = "licensePlateDataGridViewTextBoxColumn";
+            // 
+            // comfortClassDataGridViewTextBoxColumn
+            // 
+            this.comfortClassDataGridViewTextBoxColumn.DataPropertyName = "Comfort_Class";
+            this.comfortClassDataGridViewTextBoxColumn.HeaderText = "Тариф";
+            this.comfortClassDataGridViewTextBoxColumn.Name = "comfortClassDataGridViewTextBoxColumn";
+            // 
+            // idServiceDataGridViewTextBoxColumn
+            // 
+            this.idServiceDataGridViewTextBoxColumn.DataPropertyName = "id_Service";
+            this.idServiceDataGridViewTextBoxColumn.HeaderText = "Номер услуги";
+            this.idServiceDataGridViewTextBoxColumn.Name = "idServiceDataGridViewTextBoxColumn";
+            // 
+            // serviceNameDataGridViewTextBoxColumn
+            // 
+            this.serviceNameDataGridViewTextBoxColumn.DataPropertyName = "Service_Name";
+            this.serviceNameDataGridViewTextBoxColumn.HeaderText = "Название услуги";
+            this.serviceNameDataGridViewTextBoxColumn.Name = "serviceNameDataGridViewTextBoxColumn";
+            // 
+            // servicePriceDataGridViewTextBoxColumn
+            // 
+            this.servicePriceDataGridViewTextBoxColumn.DataPropertyName = "Service_Price";
+            this.servicePriceDataGridViewTextBoxColumn.HeaderText = "Цена услуги";
+            this.servicePriceDataGridViewTextBoxColumn.Name = "servicePriceDataGridViewTextBoxColumn";
+            // 
+            // idDriverDataGridViewTextBoxColumn
+            // 
+            this.idDriverDataGridViewTextBoxColumn.DataPropertyName = "id_Driver";
+            this.idDriverDataGridViewTextBoxColumn.HeaderText = "Номер водителя";
+            this.idDriverDataGridViewTextBoxColumn.Name = "idDriverDataGridViewTextBoxColumn";
+            // 
+            // fullNameDataGridViewTextBoxColumn
+            // 
+            this.fullNameDataGridViewTextBoxColumn.DataPropertyName = "Full_Name";
+            this.fullNameDataGridViewTextBoxColumn.HeaderText = "ФИО";
+            this.fullNameDataGridViewTextBoxColumn.Name = "fullNameDataGridViewTextBoxColumn";
+            // 
+            // idCarDataGridViewTextBoxColumn1
+            // 
+            this.idCarDataGridViewTextBoxColumn1.DataPropertyName = "id_Car";
+            this.idCarDataGridViewTextBoxColumn1.HeaderText = "Номер машины";
+            this.idCarDataGridViewTextBoxColumn1.Name = "idCarDataGridViewTextBoxColumn1";
             // 
             // Form1
             // 
@@ -733,36 +733,15 @@
         private Taxi_v2DataSet taxi_v2DataSet;
         private System.Windows.Forms.BindingSource carsBindingSource;
         private Taxi_v2DataSetTableAdapters.CarsTableAdapter carsTableAdapter;
-        private System.Windows.Forms.DataGridViewTextBoxColumn idcarDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn carModelDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn licensePlateDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn comfortClassDataGridViewTextBoxColumn;
         private System.Windows.Forms.BindingSource extraServicesBindingSource;
         private Taxi_v2DataSetTableAdapters.ExtraServicesTableAdapter extraServicesTableAdapter;
-        private System.Windows.Forms.DataGridViewTextBoxColumn idServiceDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn serviceNameDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn servicePriceDataGridViewTextBoxColumn;
         private System.Windows.Forms.BindingSource extraServicesBindingSource1;
         private System.Windows.Forms.BindingSource driversBindingSource;
         private Taxi_v2DataSetTableAdapters.DriversTableAdapter driversTableAdapter;
-        private System.Windows.Forms.DataGridViewTextBoxColumn idDriverDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn fullNameDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn idCarDataGridViewTextBoxColumn1;
         private System.Windows.Forms.BindingSource tariffsBindingSource;
         private Taxi_v2DataSetTableAdapters.TariffsTableAdapter tariffsTableAdapter;
-        private System.Windows.Forms.DataGridViewTextBoxColumn idTariffDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn tariffNameDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn basePriceDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn pricePerKmDataGridViewTextBoxColumn;
         private System.Windows.Forms.BindingSource tripsBindingSource;
         private Taxi_v2DataSetTableAdapters.TripsTableAdapter tripsTableAdapter;
-        private System.Windows.Forms.DataGridViewTextBoxColumn idTripDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn idTariffDataGridViewTextBoxColumn1;
-        private System.Windows.Forms.DataGridViewTextBoxColumn idDriverDataGridViewTextBoxColumn1;
-        private System.Windows.Forms.DataGridViewTextBoxColumn idServiceDataGridViewTextBoxColumn1;
-        private System.Windows.Forms.DataGridViewTextBoxColumn distanceDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn totalPriceDataGridViewTextBoxColumn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn tripDateDataGridViewTextBoxColumn;
         private System.Windows.Forms.BindingSource driversBindingSource1;
         private System.Windows.Forms.BindingSource tariffsBindingSource1;
         private System.Windows.Forms.BindingSource taxiv2DataSetBindingSource;
@@ -772,6 +751,27 @@
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.DataGridViewTextBoxColumn idTripDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn idTariffDataGridViewTextBoxColumn1;
+        private System.Windows.Forms.DataGridViewTextBoxColumn idDriverDataGridViewTextBoxColumn1;
+        private System.Windows.Forms.DataGridViewTextBoxColumn idServiceDataGridViewTextBoxColumn1;
+        private System.Windows.Forms.DataGridViewTextBoxColumn distanceDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn totalPriceDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn tripDateDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn idTariffDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn tariffNameDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn basePriceDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn pricePerKmDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn idcarDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn carModelDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn licensePlateDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn comfortClassDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn idServiceDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn serviceNameDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn servicePriceDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn idDriverDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn fullNameDataGridViewTextBoxColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn idCarDataGridViewTextBoxColumn1;
     }
 }
 
