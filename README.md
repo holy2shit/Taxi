@@ -16,12 +16,3 @@
 * `Tariffs` (`Id_Tariff`, `Tariff_Name`, `BasePrice`, `PricePerKm`) — справочник тарифов.
 * `Drivers` (`Id_Driver`, `Full_Name`, `Car_Info`) — водители и автомобили.
 * `Trips` (`Id_Trip`, `Id_Tariff`, `Id_Driver`, `Distance`, `Total_Price`, `Trip_Date`) — журнал поездок.
-
-## Запуск
-1. Склонировать репозиторий:
-   ```bash
-   git clone https://github.com
-   ```
-2. Открыть `Taxi v1.slnx` (или `Taxi v2.slnx`) в Visual Studio.
-3. При использовании 64-битного драйвера Access в свойствах проекта во вкладке **Сборка** выбрать `Any CPU` и снять галочку **Предпочитается 32-разрядная версия**.
-4. Запустить проект (`F5`).
